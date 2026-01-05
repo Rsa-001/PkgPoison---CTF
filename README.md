@@ -1,4 +1,4 @@
-# PkgPoison - CTF
+# PkgPoison-CTF
 
 Project name: [PkgPoison](https://rsas-book.gitbook.io/rsas-book/projects/my-ctfs/pkgpoison)
 
